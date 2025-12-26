@@ -1,0 +1,50 @@
+✅ STEP 1 — Are you inside your virtual environment?
+
+When the venv is active, your PowerShell prompt should start like this:
+
+(.venv) PS C:\Users\...
+
+
+But your output shows:
+
+PS C:\Users\LENOVO\...
+
+
+✔ Your virtual environment is NOT activated.
+So Jupyter installed earlier is not available.
+
+✅ STEP 2 — Activate your .venv
+
+Go to your project folder (where .venv exists):
+
+cd "C:\Users\LENOVO\OneDrive\Documents\ETL Automation Testing\demo_nov17"
+
+
+Now activate:
+
+.\.venv\Scripts\activate
+
+
+You should now see:
+
+(.venv) PS C:\Users\LENOVO\...
+
+✅ STEP 3 — Check if Jupyter is installed
+
+Run:
+
+pip show jupyter
+
+
+If it shows nothing, then install only Notebook (avoids long path errors):
+
+pip install notebook
+
+✅ STEP 4 — Run the Notebook
+
+Now run:
+
+jupyter notebook
+
+
+It should open your browser.
